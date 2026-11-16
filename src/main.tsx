@@ -15,8 +15,19 @@ import { ErrorBoundary } from "@/components/ui/ErrorBoundary";
 import { ThemeProvider } from "@/contexts/ThemeContext";
 import { ToastProvider } from "@/contexts/ToastContext";
 import { initTheme } from "@/lib/theme";
+import { playIntro } from "@/lib/intro.js";
 
 initTheme();
+
+// Opening titles, once per app start; the app loads underneath.
+void playIntro({
+  id: "shelfmark",
+  logo: "/favicon.svg",
+  name: ["Shelf", "mark"],
+  slogan: "Everything on your shelf, at a glance.",
+  accent: "#c45a5c",
+  display: '"Sora", "DM Sans", system-ui, sans-serif',
+});
 
 const queryClient = new QueryClient({
   defaultOptions: { queries: { retry: 1, refetchOnWindowFocus: false } },
