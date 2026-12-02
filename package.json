@@ -35,8 +35,12 @@
   "overrides": {
     "@capacitor/assets": {
       "sharp": "^0.35.4",
-      "tar": "^7.5.22",
+      "tar": "^8.0.5",
       "uuid": "^11.1.1"
+    },
+    "tar": "^8.0.5",
+    "workbox-build": {
+      "glob": "^14.0.7"
     }
   },
   "dependencies": {
@@ -64,7 +68,7 @@
     "tailwind-merge": "^3.7.0"
   },
   "devDependencies": {
-    "@capacitor/assets": "^3.0.5",
+    "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "^7.2.0",
     "@eslint/js": "^9.21.0",
     "@tailwindcss/vite": "^4.3.3",
@@ -88,6 +92,6 @@
     "typescript-eslint": "^8.71.1",
     "vite": "^6.0.1",
     "vite-plugin-pwa": "^1.2.0",
-    "vitest": "^3.0.5"
+    "vitest": "^5.1.2"
   }
 }
